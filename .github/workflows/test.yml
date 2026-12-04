@@ -36,10 +36,10 @@ jobs:
           TAP="$(brew --repository)/Library/Taps/qtorb/homebrew-rosmarops"
           echo "TAP=$TAP" >> "$GITHUB_ENV"
           # The previous release first, to check the integrity prompt after an upgrade.
-          sed -e 's|v0.22.0.tar.gz|v0.21.0.tar.gz|' \
-              -e 's|b60c1de876d828f77f2954698994892c1e5ac5269622a6f11a281a13e8b7b5ef|6bfbd1ca0956c44fda1f3b08ae09a33f5b8092191fad72085d3d3318a00c7efd|' \
+          sed -e 's|v0.22.1.tar.gz|v0.22.0.tar.gz|' \
+              -e 's|195d0c8b96cc71e16d7c6f57542bd89a910e111fa95f1f3aaea14bb488d83385|b60c1de876d828f77f2954698994892c1e5ac5269622a6f11a281a13e8b7b5ef|' \
               Formula/rosmarops.rb > "$TAP/Formula/rosmarops.rb"
-      - name: Install the previous release (0.21.0) and run it once
+      - name: Install the previous release (0.22.0) and run it once
         shell: bash
         run: |
           set -euo pipefail
