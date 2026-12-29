@@ -1,8 +1,8 @@
 class Rosmarops < Formula
   desc "See what your AI coding agents can reach on your computer, and how one agent can change another"
   homepage "https://github.com/qtorb/rosmarops"
-  url "https://github.com/qtorb/rosmarops/archive/refs/tags/v0.26.2.tar.gz"
-  sha256 "3d5f67cdbe919277c09d60e8d9ae68c9205af747729179d8b3e8f236f9a70df2"
+  url "https://github.com/qtorb/rosmarops/archive/refs/tags/v0.27.0.tar.gz"
+  sha256 "f52fb5d65de24811b2818b2beaa2c876d56f79143cb0c44152cb3e995482ad5f"
   license "AGPL-3.0-only"
 
   depends_on "go" => :build
